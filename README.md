@@ -2,11 +2,14 @@
 
 面向欧洲大件家具跨境电商（Amazon EU 搜索场 × TikTok Shop 欧洲 内容场，Wayfair / Temu / ManoMano 为扩展渠道）的个人 Agent Skill 收集与跟踪库。
 
+仓库地址：https://github.com/JackyYTWang/european-furniture-skill-library
+
 ## 这个库做什么
 
 1. **精选收录**：把与业务直接相关的 MIT 许可技能下载到 `curated/`，可直接阅读、复制使用或让 AI 助手引用。
 2. **上游跟踪**：`sources.json` 维护 15 个 GitHub 仓库；`state.json` 记录每个仓库最近一次快照（`pushed_at`、stars、全部 `SKILL.md` 路径及 sha）。
 3. **每周扫变化**：每周一 09:00（Asia/Shanghai）自动运行扫描脚本，调用 GitHub REST API，只报告新增 / 更新 / 删除的技能与仓库级变化；无变化只报「本周无变化」。
+4. **入库推送**：周报出现亮点技能后，确认许可 → 加入 `curated.json` → 运行 `sync_curated.py` 与 `build_catalog.py` → `git commit && git push`，GitHub 上的库随之更新。
 
 ## 目录结构
 
