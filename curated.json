@@ -1,0 +1,23 @@
+{
+  "note": "只收录明确声明 MIT 许可的上游技能；未声明许可或 NOASSERTION 的仓库仅在 catalog 中做索引链接，不复制正文。",
+  "items": [
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/public-research/sealeap-amazon-ppwr-packaging-audit", "name": "sealeap-amazon-ppwr-packaging-audit", "topic": "欧洲包装 PPWR/EPR 材料自查" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/weixin/tianlu/sealeap-tianlu-amazon-eu-compliance-system-audit", "name": "sealeap-tianlu-amazon-eu-compliance-system-audit", "topic": "EU 合规体系核对（VAT/EPR/GPSR/关务）" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/douyin/xiezhi/sealeap-xiezhi-amazon-high-ticket-unit-economics-gate", "name": "sealeap-xiezhi-amazon-high-ticket-unit-economics-gate", "topic": "高客单单位经济闸门" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/amazon-official/sealeap-amazon-home-multimarket-expansion", "name": "sealeap-amazon-home-multimarket-expansion", "topic": "家居品类多站点拓展" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/bilibili/suanni/sealeap-suanni-amazon-unit-profit-breakeven", "name": "sealeap-suanni-amazon-unit-profit-breakeven", "topic": "单件利润与盈亏平衡" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/bilibili/taotie/sealeap-taotie-amazon-fba-first-leg-freight-selection", "name": "sealeap-taotie-amazon-fba-first-leg-freight-selection", "topic": "头程海运方案比选" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/douyin/xiezhi/sealeap-xiezhi-amazon-product-selection-eight-gates", "name": "sealeap-xiezhi-amazon-product-selection-eight-gates", "topic": "选品八道闸门" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/douyin/xiezhi/sealeap-xiezhi-amazon-scenario-led-differentiation", "name": "sealeap-xiezhi-amazon-scenario-led-differentiation", "topic": "场景驱动的差异化" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/bilibili/hundun/sealeap-hundun-amazon-competitor-scorecard-matrix", "name": "sealeap-hundun-amazon-competitor-scorecard-matrix", "topic": "竞品记分卡矩阵" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/bilibili/chongming/sealeap-chongming-amazon-new-listing-build-checklist", "name": "sealeap-chongming-amazon-new-listing-build-checklist", "topic": "新品上架构建检查表" },
+    { "repo": "xjli360/sealeap-amazon-skills", "branch": "main", "dir": "amazon-skills/douyin/qinglong/sealeap-qinglong-amazon-ad-diagnostics-high-ticket", "name": "sealeap-qinglong-amazon-ad-diagnostics-high-ticket", "topic": "高客单广告诊断" },
+    { "repo": "xjli360/sealeap-ecommerce-skills", "branch": "main", "dir": "sealeap-amazon-skills/wayfair/sealeap-wayfair-order-multibox", "name": "sealeap-wayfair-order-multibox", "topic": "Wayfair 多箱订单校验" },
+    { "repo": "xjli360/sealeap-ecommerce-skills", "branch": "main", "dir": "sealeap-amazon-skills/wayfair/sealeap-wayfair-wholesale-economics", "name": "sealeap-wayfair-wholesale-economics", "topic": "Wayfair 供货贡献与广告预算" },
+    { "repo": "xjli360/sealeap-ecommerce-skills", "branch": "main", "dir": "sealeap-amazon-skills/wayfair/sealeap-wayfair-packaging-damage", "name": "sealeap-wayfair-packaging-damage", "topic": "包装破损与装配改进" },
+    { "repo": "nexscope-ai/Amazon-Skills", "branch": "main", "dir": "amazon-keyword-research", "name": "amazon-keyword-research", "topic": "亚马逊关键词与市场机会" },
+    { "repo": "nexscope-ai/Amazon-Skills", "branch": "main", "dir": "amazon-listing-optimization", "name": "amazon-listing-optimization", "topic": "Listing 创建与审计优化" },
+    { "repo": "nexscope-ai/Amazon-Skills", "branch": "main", "dir": "amazon-international-listings", "name": "amazon-international-listings", "topic": "亚马逊多站点 Listing 本地化" },
+    { "repo": "kostja94/marketing-skills", "branch": "main", "dir": "skills/content/translation", "name": "translation", "topic": "翻译工作流：术语表、风格指南、质检" }
+  ]
+}

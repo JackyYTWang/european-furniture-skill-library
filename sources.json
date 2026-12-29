@@ -1,0 +1,28 @@
+{
+  "updated_at": "2026-12-29",
+  "purpose": "欧洲大件家具跨境电商（Amazon EU 搜索场 × TikTok Shop 欧洲 内容场；Wayfair/Temu/ManoMano 扩展）个人 skill 库扫描源",
+  "focus_keywords": [
+    "furniture", "cabinet", "wardrobe", "bed", "bathroom", "vanity", "sofa", "garden", "carport", "outdoor",
+    "wayfair", "manomano", "temu", "tiktok", "amazon", "listing", "keyword", "review", "competitor",
+    "high-ticket", "unit-economics", "profit", "margin", "pricing", "packaging", "multibox", "carton",
+    "ppwr", "epr", "vat", "weee", "gpsr", "compliance", "logistics", "freight", "inventory", "return",
+    "translation", "localization", "product-research", "product-selection", "sourcing", "supplier", "launch"
+  ],
+  "repos": [
+    { "repo": "xjli360/sealeap-amazon-skills", "note": "604 个亚马逊运营技能，中文，含大件多箱、欧洲包装 PPWR、高客单经济模型、欧盟合规审计；MIT" },
+    { "repo": "xjli360/sealeap-ecommerce-skills", "note": "198 个多平台技能，含 Wayfair 批发经济、多箱订单校验、包装破损与装配改进；MIT" },
+    { "repo": "nexscope-ai/eCommerce-Skills", "note": "162 个电商技能，含跨境、运费、退货、竞品价格；MIT" },
+    { "repo": "nexscope-ai/Amazon-Skills", "note": "亚马逊关键词、Listing 优化、国际站点本地化、竞品分析、利润测算；免 API Key" },
+    { "repo": "qwqess121/ecommerce-ai-skills", "note": "中文亚马逊运营 Skill 套件：13 步 Listing 诊断、竞品分析、产品开发、广告策略、TikTok 视频拆解" },
+    { "repo": "motiful/product-shots", "note": "一张产品图生成整套电商视觉（主图、A+、多角度、场景图）；开源" },
+    { "repo": "zhuoxinsi/wayfair-newbie-guide", "note": "Wayfair 平台操作与决策技能包，基于官方文档与供应商 FAQ，含官方口径纠正表" },
+    { "repo": "JayGPTPro/amazon-pro-skills", "note": "67 个亚马逊卖家技能，含关税/FBA 计算、合规、供应商谈判；注意：未声明 license，仅索引，不复制正文" },
+    { "repo": "aronhy/tiktok-agent-skills", "note": "TikTok Shop 运营 Skill：选品、爆款视频发现、达人匹配（需 KSS MCP）" },
+    { "repo": "xianyu110/ecommerce-image-skills", "note": "12 个电商出图 Agent Skills：白底主图、A+、场景图、尺寸图、多角度套图" },
+    { "repo": "xianyu110/ecommerce-video-skills", "note": "12 个电商短视频 Agent Skills：3 秒钩子、卖点分镜、图生视频提示词、多语言配音、封面 A/B" },
+    { "repo": "autoagc/linkpix-skills", "note": "339 个电商 AI Agent Skills：商品图、带货视频、爆款复刻、跨境选品" },
+    { "repo": "CoderAndyLee/amz-review-analysis-skill", "note": "亚马逊评论分析：卖家精灵 Review 表 → 一/二/三级分类树 → HTML 看板 + Excel" },
+    { "repo": "xianglouw/ecom-agent-skills", "note": "跨境卖家重复运营自动化：费率查询、利润定价、广告脚本、采购单、投放复盘，输出 Excel" },
+    { "repo": "kostja94/marketing-skills", "note": "营销技能集，含 translation（术语表 + 风格指南 + 本地化质检）与 localization-strategy" }
+  ]
+}
